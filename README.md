@@ -287,11 +287,11 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 ## Loss Vs Epoch Plot
 
-<img width="1077" height="838" alt="image" src="https://github.com/user-attachments/assets/46c8518e-d3ef-4fd2-97f3-4e4c95536dc1" />
+<img width="855" height="602" alt="image" src="https://github.com/user-attachments/assets/5eedc46d-81c3-4239-b170-ea0f9be6a601" />
 
 
 ### Sample Text Prediction
-<img width="471" height="641" alt="image" src="https://github.com/user-attachments/assets/451ac052-afac-46c3-8132-8adb3c51e93a" />
+<img width="406" height="603" alt="image" src="https://github.com/user-attachments/assets/fecc882d-ca81-4534-b820-5b0a59548e1b" />
 
 ## RESULT
 Thus, an LSTM-based model for recognizing the named entities in the text has been developed successfully.
