@@ -35,9 +35,9 @@ Train the model over multiple epochs, tracking loss.
 
 ## PROGRAM
 
-### Name: AJAYRAJA RATHINAM T
+### Name: PAKANATI MONISH
 
-### Register Number: 212224240006
+### Register Number: 212224240109
 
 ```python
 import pandas as pd
